@@ -1,0 +1,10 @@
+Model_Name,Metric_Type,Score
+Ridge Regression,MAE,0.29005148830814736
+Ridge Regression,RMSE,0.3362571969768224
+Ridge Regression,R2,0.5789701891970738
+Logistic Regression,Accuracy,0.893
+Logistic Regression,Precision,0.8917112299465241
+Logistic Regression,Recall,0.8935030140656397
+Logistic Regression,F1 Score,0.8926062228169956
+Logistic Regression,ROC-AUC,0.96856109310825
+KMeans,Clusters,4.0
